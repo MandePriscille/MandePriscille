@@ -1,5 +1,5 @@
 <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:093646,100:1D7A8C&height=200&section=header&text=Priscille%20Mande&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20%7C%20Web%20%7C%20Mobile%20Developer&descAlignY=62&descSize=18" width="100%" />
-<a href="https://www.linkedin.com/in/priscille-mande-448171279/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:mandepriscille1@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="#"> <img src="https://img.shields.io/badge/Portfolio-6E56CF?style=for-the-badge&logo=vercel&logoColor=white" /> </a>
+<a href="https://www.linkedin.com/in/priscille-mande-448171279/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:mandepriscille1@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="https://priscille-mande.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-6E56CF?style=for-the-badge&logo=vercel&logoColor=white" /> </a>
 
 <br/><br/>
 
@@ -87,7 +87,7 @@
 | ✉️ Email | [mandepriscille1@gmail.com](mailto:mandepriscille1@gmail.com) |
 | 🔗 LinkedIn | [Priscille Mande](https://www.linkedin.com/in/priscille-mande-448171279/) |
 | 📱 Téléphone | +237 682 20 61 25 |
-| 🌐 Portfolio | *(en cours...)* |
+| 🌐 Portfolio | [priscille-mande.vercel.app](https://priscille-mande.vercel.app/) |
 
 </div>
 
